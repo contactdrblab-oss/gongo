@@ -15,20 +15,49 @@ tr.urgent td{background:#fce4d6}.tag{color:#c00000;font-weight:bold;white-space:
 td.core{white-space:pre-line}.muted{color:#6b7280;font-size:13px}
 input[type=search]{width:100%;max-width:420px;padding:8px;border:1px solid #c9d3e0;border-radius:6px;margin-bottom:8px}
 .wrap{overflow-x:auto}a{color:#0563c1}
+/* 체크·메모 줄 */
+#trec tr.item td{border-bottom:none}
+#trec tr.strow td{border-bottom:3px solid #c9d3e0;padding-top:0}
+.stbox{display:flex;gap:10px;align-items:flex-start;background:#f7f9fc;border:1px solid #dde3ec;border-radius:8px;padding:8px}
+.checks{display:flex;gap:6px;flex-wrap:wrap;flex:0 0 auto}
+.checks label{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1px solid #c9d3e0;border-radius:16px;padding:5px 10px;cursor:pointer;white-space:nowrap;font-size:14px}
+.checks input{width:17px;height:17px;margin:0}
+.checks label.on{background:#1f4e78;color:#fff;border-color:#1f4e78}
+.memo{flex:1 1 auto;display:flex;flex-direction:column;gap:2px;min-width:0}
+.memo textarea{width:100%;min-height:36px;padding:7px;border:1px solid #c9d3e0;border-radius:6px;font:inherit;font-size:14px;resize:vertical}
+.msg{font-size:12px;color:#6b7280;min-height:16px}.msg.err{color:#c00000}
+#tnotes td.st{font-weight:bold;white-space:nowrap}#tnotes td.mm{white-space:pre-wrap}
+/* 휴대폰: 추천 공고 표를 카드 모양으로 */
+@media (max-width:760px){
+ main{padding:10px 10px 40px}header{padding:14px}header h1{font-size:19px}section{padding:10px}
+ #trec thead{display:none}#trec,#trec tbody,#trec tr,#trec td{display:block;width:100%}
+ #trec tr.item{border-top:3px solid #1f4e78;padding-top:6px}
+ #trec tr.item td{padding:3px 6px;border:none}
+ #trec tr.item td[data-label]:not(:empty)::before{content:attr(data-label);display:block;font-size:12px;color:#6b7280}
+ #trec tr.item td.t{font-weight:bold;font-size:15px}
+ #trec tr.strow td{border-bottom:none;padding:6px 0 14px}
+ .stbox{flex-direction:column}.checks{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%}
+ .checks label{justify-content:center;padding:9px 2px;font-size:14px;gap:3px}
+ .memo{width:100%}.memo textarea{min-height:60px;font-size:16px}
+}
 </style></head><body>
 <header><h1>정부 R&amp;D·지원사업 공고 모음</h1>
-<div class="sub">㈜닥터비랩 · 김봉이 교수 연구실 맞춤 · 마지막 갱신 2026-12-17 12:33</div></header><main>
+<div class="sub">㈜닥터비랩 · 김봉이 교수 연구실 맞춤 · 마지막 갱신 2026-12-17 12:33</div></header><main data-api="https://script.google.com/macros/s/AKfycbxB48GpzIlNcUvGKiA9xnEYcuCYCqJTYfKvAKwqXhBCgcReTy_5qFLgHalSnArkkIksCg/exec">
 <div id="stale" class="banner stale" data-date="2026-12-17" style="display:none">⚠ 이 페이지는 2026-12-17에 마지막으로 갱신되었습니다. 오늘 자동 실행이 안 되었을 수 있습니다.</div>
 <div class="banner ok">신규 공고 59건 중 추천 3건 / 수집 정상 완료</div>
-<nav><a href="#rec">추천 공고</a><a href="#all">전체 신규 공고</a><a href="#status">수집 현황</a></nav>
-<section id="rec"><h2>추천 공고</h2><div class="wrap"><table><thead><tr><th>구분</th><th>과제명</th><th>부처·전문기관</th><th>접수기간</th><th>핵심 내용</th><th>추천 주관기관</th><th>추천 이유</th><th>링크</th></tr></thead><tbody>
-<tr class="urgent"><td><span class=tag>마감 임박<br>D-10</span></td><td>2027년 일본 도쿄 K-F&amp;B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 변경 공고(FOODEX JAPAN 2027 &amp; 팝업스토어)</td><td>중소벤처기업부 (기업마당 지원사업 공고)</td><td>2026-12-15 ~ 2026-12-27</td><td class="core">일본 도쿄 식품박람회(FOODEX JAPAN 2027) 참가와 현지 팝업스토어 운영으로 한국 식품기업의 일본 판로 개척을 돕는 수출 모임(컨소시엄) 참여기업 모집
-중소 식품기업 대상 / 지원 규모·기간은 본문 내용이 수집되지 않아 공고문 확인 필요</td><td>㈜닥터비랩</td><td>건강기능식품을 만드는 닥터비랩이 일본 수출 판로를 넓힐 수 있는 기회임</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128424" target="_blank" rel="noopener noreferrer">열기</a></td></tr>
-<tr class="urgent"><td><span class=tag>마감 임박<br>D-13</span></td><td>2027년 H-E-B Central Market 유통망 입점 지원 사업 공고</td><td>농림축산식품부 (기업마당 지원사업 공고)</td><td>2026-12-15 ~ 2026-12-30</td><td class="core">미국 대형 식료품 체인(H-E-B Central Market) 매장에 한국 농식품을 입점시키도록 지원
-농식품 수출기업 대상 / 지원 금액·기간은 본문 내용이 수집되지 않아 공고문 확인 필요</td><td>㈜닥터비랩</td><td>닥터비랩 제품을 미국 매장에 입점시켜 수출을 시작할 수 있는 기회임(제품이 지원 품목에 해당하는지 확인 필요)</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128422" target="_blank" rel="noopener noreferrer">열기</a></td></tr>
-<tr class=""><td></td><td>2026년 바이오헬스 글로벌 수출부대비용 지원 신청 공고(지원 확대)</td><td>보건복지부 (기업마당 지원사업 공고)</td><td></td><td class="core">바이오헬스(의약품·화장품·건강 관련 제품) 기업이 수출할 때 드는 부대비용(인증, 물류, 마케팅 등)을 지원, 이번에 지원 확대
-바이오헬스 수출 중소기업 대상 / 지원 금액·기간은 본문 내용이 수집되지 않아 공고문 확인 필요</td><td>㈜닥터비랩</td><td>인도네시아 수출을 준비 중인 닥터비랩의 수출 준비 비용을 줄일 수 있음</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128418" target="_blank" rel="noopener noreferrer">열기</a></td></tr>
+<nav><a href="#rec">추천 공고</a><a href="#notes">체크·메모 기록</a><a href="#all">전체 신규 공고</a><a href="#status">수집 현황</a></nav>
+<section id="rec"><h2>추천 공고</h2><p class="muted">각 공고 아래에서 진행 상태를 체크하고 비고를 남길 수 있습니다. 링크를 아는 사람 모두에게 똑같이 보이며, 자동으로 저장됩니다.</p><div class="wrap"><table id="trec"><thead><tr><th>구분</th><th>과제명</th><th>부처·전문기관</th><th>접수기간</th><th>핵심 내용</th><th>추천 주관기관</th><th>추천 이유</th><th>링크</th></tr></thead><tbody>
+<tr class="item urgent"><td><span class=tag>마감 임박 D-10</span></td><td class="t">2027년 일본 도쿄 K-F&amp;B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 변경 공고(FOODEX JAPAN 2027 &amp; 팝업스토어)</td><td data-label="부처·전문기관">중소벤처기업부 (기업마당 지원사업 공고)</td><td data-label="접수기간">2026-12-15 ~ 2026-12-27</td><td class="core" data-label="핵심 내용">일본 도쿄 식품박람회(FOODEX JAPAN 2027) 참가와 현지 팝업스토어 운영으로 한국 식품기업의 일본 판로 개척을 돕는 수출 모임(컨소시엄) 참여기업 모집
+중소 식품기업 대상 / 지원 규모·기간은 본문 내용이 수집되지 않아 공고문 확인 필요</td><td data-label="추천 주관기관">㈜닥터비랩</td><td data-label="추천 이유">건강기능식품을 만드는 닥터비랩이 일본 수출 판로를 넓힐 수 있는 기회임</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128424" target="_blank" rel="noopener noreferrer">공고 원문 열기</a></td></tr>
+<tr class="strow urgent"><td colspan="8"><div class="stbox" data-id="bizinfo_support:PBLN_000000000128424" data-title="2027년 일본 도쿄 K-F&amp;B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 변경 공고(FOODEX JAPAN 2027 &amp; 팝업스토어)" data-link="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128424"><div class="checks"><label><input type="checkbox" value="확인완료">확인완료</label><label><input type="checkbox" value="검토중">검토중</label><label><input type="checkbox" value="진행중">진행중</label><label><input type="checkbox" value="제외">제외</label></div><div class="memo"><textarea rows="1" maxlength="2000" aria-label="비고" placeholder="비고 — 누구나 메모 가능, 자동 저장"></textarea><span class="msg"></span></div></div></td></tr>
+<tr class="item urgent"><td><span class=tag>마감 임박 D-13</span></td><td class="t">2027년 H-E-B Central Market 유통망 입점 지원 사업 공고</td><td data-label="부처·전문기관">농림축산식품부 (기업마당 지원사업 공고)</td><td data-label="접수기간">2026-12-15 ~ 2026-12-30</td><td class="core" data-label="핵심 내용">미국 대형 식료품 체인(H-E-B Central Market) 매장에 한국 농식품을 입점시키도록 지원
+농식품 수출기업 대상 / 지원 금액·기간은 본문 내용이 수집되지 않아 공고문 확인 필요</td><td data-label="추천 주관기관">㈜닥터비랩</td><td data-label="추천 이유">닥터비랩 제품을 미국 매장에 입점시켜 수출을 시작할 수 있는 기회임(제품이 지원 품목에 해당하는지 확인 필요)</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128422" target="_blank" rel="noopener noreferrer">공고 원문 열기</a></td></tr>
+<tr class="strow urgent"><td colspan="8"><div class="stbox" data-id="bizinfo_support:PBLN_000000000128422" data-title="2027년 H-E-B Central Market 유통망 입점 지원 사업 공고" data-link="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128422"><div class="checks"><label><input type="checkbox" value="확인완료">확인완료</label><label><input type="checkbox" value="검토중">검토중</label><label><input type="checkbox" value="진행중">진행중</label><label><input type="checkbox" value="제외">제외</label></div><div class="memo"><textarea rows="1" maxlength="2000" aria-label="비고" placeholder="비고 — 누구나 메모 가능, 자동 저장"></textarea><span class="msg"></span></div></div></td></tr>
+<tr class="item"><td></td><td class="t">2026년 바이오헬스 글로벌 수출부대비용 지원 신청 공고(지원 확대)</td><td data-label="부처·전문기관">보건복지부 (기업마당 지원사업 공고)</td><td data-label="접수기간"></td><td class="core" data-label="핵심 내용">바이오헬스(의약품·화장품·건강 관련 제품) 기업이 수출할 때 드는 부대비용(인증, 물류, 마케팅 등)을 지원, 이번에 지원 확대
+바이오헬스 수출 중소기업 대상 / 지원 금액·기간은 본문 내용이 수집되지 않아 공고문 확인 필요</td><td data-label="추천 주관기관">㈜닥터비랩</td><td data-label="추천 이유">인도네시아 수출을 준비 중인 닥터비랩의 수출 준비 비용을 줄일 수 있음</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128418" target="_blank" rel="noopener noreferrer">공고 원문 열기</a></td></tr>
+<tr class="strow"><td colspan="8"><div class="stbox" data-id="bizinfo_support:PBLN_000000000128418" data-title="2026년 바이오헬스 글로벌 수출부대비용 지원 신청 공고(지원 확대)" data-link="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128418"><div class="checks"><label><input type="checkbox" value="확인완료">확인완료</label><label><input type="checkbox" value="검토중">검토중</label><label><input type="checkbox" value="진행중">진행중</label><label><input type="checkbox" value="제외">제외</label></div><div class="memo"><textarea rows="1" maxlength="2000" aria-label="비고" placeholder="비고 — 누구나 메모 가능, 자동 저장"></textarea><span class="msg"></span></div></div></td></tr>
 </tbody></table></div></section>
+<section id="notes"><h2>체크·메모 기록 전체 (<span id="notes-n">-</span>건)</h2><p class="muted">지금까지 체크나 비고를 남긴 모든 공고입니다. 날짜가 지나 위 목록에서 사라진 공고도 여기 남습니다. 바꾸려면 그 날짜의 "지난 보고서" 페이지에서 고치면 됩니다.</p><div class="wrap"><table id="tnotes"><thead><tr><th>상태</th><th>과제명</th><th>비고</th></tr></thead><tbody><tr><td colspan="3" class="muted">불러오는 중…</td></tr></tbody></table></div></section>
 <section id="all"><h2>전체 신규 공고 (59건, 필터링 전 · 교차 확인용)</h2><input type="search" placeholder="검색 (제목·기관·사이트)" oninput="f(this,'tall')"><div class="wrap"><table id="tall"><thead><tr><th>사이트</th><th>게시판</th><th>제목</th><th>기관</th><th>등록일</th><th>접수기간</th><th>Claude 판단</th><th>링크</th></tr></thead><tbody>
 <tr><td>기업마당</td><td>지원사업 공고</td><td>[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)</td><td>충청남도</td><td>2026-12-16</td><td>2026-12-15 ~ 2026-12-23</td><td>제외 (제목·요약 기준)</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128431" target="_blank" rel="noopener noreferrer">열기</a></td></tr>
 <tr><td>기업마당</td><td>지원사업 공고</td><td>[경남] 통영시 2027년 보스턴 국제수산박람회 참가업체 모집 공고</td><td>경상남도</td><td>2026-12-16</td><td>2026-12-14 ~ 2026-12-18</td><td>제외 (제목·요약 기준)</td><td><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&amp;rowsSel=&amp;rows=15&amp;cpage=&amp;cat=&amp;schPblancDiv=01&amp;schJrsdCodeTy=&amp;schWntyAt=&amp;schAreaDetailCodes=&amp;schEndAt=N&amp;orderGb=&amp;sort=&amp;preKeywords=&amp;condition=&amp;condition1=&amp;keyword=&amp;pblancId=PBLN_000000000128430" target="_blank" rel="noopener noreferrer">열기</a></td></tr>
@@ -133,4 +162,59 @@ input[type=search]{width:100%;max-width:420px;padding:8px;border:1px solid #c9d3
 function f(inp,id){var q=inp.value.toLowerCase();document.querySelectorAll('#'+id+' tbody tr').forEach(function(r){r.style.display=r.textContent.toLowerCase().indexOf(q)>=0?'':'none'})}
 (function(){var b=document.getElementById('stale');var d=b&&b.dataset.date;if(!d)return;var t=new Date();var p=function(n){return(n<10?'0':'')+n};
 var today=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());if(d<today){b.style.display='block'}})();
+
+/* ── 체크·메모: 구글 시트(Apps Script)에 저장하고 불러온다. 공고ID(data-id) 기준으로 연결 ── */
+(function(){
+var API=document.querySelector('main').getAttribute('data-api')||'';
+var DB={};
+var boxes=[].slice.call(document.querySelectorAll('.stbox'));
+function msg(box,t,err){var m=box.querySelector('.msg');m.textContent=t;m.className='msg'+(err?' err':'')}
+function mark(box){box.querySelectorAll('.checks input').forEach(function(c){c.parentNode.className=c.checked?'on':''})}
+function paint(box){var r=DB[box.getAttribute('data-id')]||{};var s=r.status||'';
+  box.querySelectorAll('.checks input').forEach(function(c){c.checked=(c.value===s)});mark(box);
+  var ta=box.querySelector('textarea');if(!box.dirty&&document.activeElement!==ta){ta.value=r.memo||''}}
+function save(box,patch){
+  var body={id:box.getAttribute('data-id'),title:box.getAttribute('data-title'),link:box.getAttribute('data-link')};
+  for(var k in patch){body[k]=patch[k]}
+  msg(box,'저장 중…');
+  fetch(API,{method:'POST',body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(d){
+    if(!d.ok){throw new Error(d.error||'저장 실패')}
+    DB[d.item.id]=d.item;
+    if('memo' in patch&&box.querySelector('textarea').value===patch.memo){box.dirty=false}
+    msg(box,box.dirty?'입력 중…':'저장됨');notes();
+  }).catch(function(e){msg(box,'저장 실패 — 인터넷 연결을 확인하고 다시 해 주세요 ('+e.message+')',true)})}
+function load(){
+  fetch(API).then(function(r){return r.json()}).then(function(d){
+    if(!d.ok){throw new Error(d.error)}
+    DB={};d.items.forEach(function(x){DB[x.id]=x});boxes.forEach(paint);notes();
+  }).catch(function(){boxes.forEach(function(b){msg(b,'저장된 체크·메모를 불러오지 못했습니다. 새로고침해 보세요.',true)})})}
+function notes(){
+  var tb=document.querySelector('#tnotes tbody');if(!tb){return}
+  var list=Object.keys(DB).map(function(k){return DB[k]}).filter(function(x){return x.status||x.memo});
+  list.sort(function(a,b){return (b.updated||'').localeCompare(a.updated||'')});
+  tb.textContent='';
+  document.getElementById('notes-n').textContent=list.length;
+  if(!list.length){var r0=tb.insertRow();var c0=r0.insertCell();c0.colSpan=3;c0.className='muted';c0.textContent='아직 남긴 체크·메모가 없습니다.';return}
+  list.forEach(function(x){var r=tb.insertRow();
+    var c1=r.insertCell();c1.className='st';c1.textContent=x.status||'-';
+    var c2=r.insertCell();
+    if(/^https?:\/\//.test(x.link||'')){var a=document.createElement('a');a.href=x.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent=x.title||x.link;c2.appendChild(a)}
+    else{c2.textContent=x.title||x.id}
+    var c3=r.insertCell();c3.className='mm';c3.textContent=x.memo||''})}
+if(!API){boxes.forEach(function(b){msg(b,'체크·메모 저장소가 아직 연결되지 않았습니다.',true);
+  b.querySelectorAll('input,textarea').forEach(function(x){x.disabled=true})});
+  var nt=document.querySelector('#tnotes tbody td');if(nt){nt.textContent='체크·메모 저장소가 아직 연결되지 않았습니다.'}return}
+boxes.forEach(function(box){
+  var cs=box.querySelectorAll('.checks input');
+  cs.forEach(function(c){c.addEventListener('change',function(){
+    cs.forEach(function(o){if(o!==c){o.checked=false}});mark(box);
+    save(box,{status:c.checked?c.value:''})})});
+  var ta=box.querySelector('textarea'),timer;
+  ta.addEventListener('input',function(){box.dirty=true;msg(box,'입력 중… (잠시 멈추면 자동 저장)');
+    clearTimeout(timer);timer=setTimeout(function(){save(box,{memo:ta.value})},1500)});
+  ta.addEventListener('blur',function(){if(box.dirty){clearTimeout(timer);save(box,{memo:ta.value})}});
+});
+load();
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'){load()}});
+})();
 </script></body></html>
